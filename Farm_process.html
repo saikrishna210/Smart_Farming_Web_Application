@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farming Process</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(to right, #d4fc79, #96e6a1);
+  text-align:center;
+  padding:20px;
+}
+
+h1{
+  color:darkgreen;
+  margin-bottom:30px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin:20px auto;
+  width:400px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.info-text{
+  font-size:15px;
+  color:#333;
+  line-height:1.6;
+  margin:10px 0 15px;
+}
+
+button{
+  padding:8px 14px;
+  margin:6px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  background:darkgreen;
+  color:white;
+}
+
+button:hover{
+  background:orange;
+  color:black;
+}
+
+/* IMAGE AREA */
+.image-box{
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transition:all 0.6s ease;
+}
+
+.image-box.show{
+  max-height:450px;
+  opacity:1;
+}
+
+.image-box img{
+  margin-top:10px;
+  border-radius:10px;
+  animation: float 1s ease-in-out;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-12px)}
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌾 Farming Process Step by Step 🌾</h1>
+
+<!-- 1 -->
+<div class="card">
+<h2>1) Soil Preparation</h2>
+<p class="info-text">
+Soil preparation improves soil structure, aeration, and water absorption.
+It helps roots grow deeply and supports healthy crop growth.
+</p>
+<button onclick="toggleImage('box1')">View Images</button>
+
+<div class="image-box" id="box1">
+<button onclick="changeImage('img1','before')">Before</button>
+<button onclick="changeImage('img1','after')">After</button><br>
+<img id="img1" src="https://t3.ftcdn.net/jpg/05/56/88/18/360_F_556881864_T6KNWit9nKkRcgo7543KQQDJfIDvtocG.jpg" width="300" height="220">
+</div>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<h2>2) Sowing Seeds</h2>
+<p class="info-text">
+Seeds are placed in the soil at proper depth and spacing.
+Correct sowing ensures good germination and uniform crop growth.
+</p>
+<button onclick="toggleImage('box2')">View Images</button>
+
+<div class="image-box" id="box2">
+<button onclick="changeImage('img2','before')">Before</button>
+<button onclick="changeImage('img2','after')">After</button><br>
+<img id="img2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGNXFRpLc1dihfVyaI24bZ1zER6dSr7VDesQ&s" width="300" height="220">
+</div>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<h2>3) Adding Fertilizers</h2>
+<p class="info-text">
+Fertilizers supply nutrients like nitrogen, phosphorus, and potassium.
+They improve soil fertility and increase crop yield.
+</p>
+<button onclick="toggleImage('box3')">View Images</button>
+
+<div class="image-box" id="box3">
+<button onclick="changeImage('img3','before')">Before</button>
+<button onclick="changeImage('img3','after')">After</button><br>
+<img id="img3" src="https://static.vecteezy.com/system/resources/previews/069/593/401/non_2x/hand-adding-fertilizer-to-tomato-plants-in-a-garden-bed-photo.jpg" width="300" height="220">
+</div>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<h2>4) Irrigation</h2>
+<p class="info-text">
+Irrigation provides water to crops at regular intervals.
+Proper watering prevents stress and supports plant growth.
+</p>
+<button onclick="toggleImage('box4')">View Images</button>
+
+<div class="image-box" id="box4">
+<button onclick="changeImage('img4','before')">Before</button>
+<button onclick="changeImage('img4','after')">After</button><br>
+<img id="img4" src="https://media.gettyimages.com/id/1982228150/photo/watering-a-lettuce-field-in-the-traditional-way.jpg?s=612x612&w=gi&k=20&c=4_IvHNSMkA_V1l5OZIhkOC2Gkg9cSRxs8617dPA7Skg=" width="300" height="220">
+</div>
+</div>
+
+<!-- 5 -->
+<div class="card">
+<h2>5) Weeding</h2>
+<p class="info-text">
+Weeds compete with crops for nutrients, water, and sunlight.
+Removing weeds improves crop health and yield.
+</p>
+<button onclick="toggleImage('box5')">View Images</button>
+
+<div class="image-box" id="box5">
+<button onclick="changeImage('img5','before')">Before</button>
+<button onclick="changeImage('img5','after')">After</button><br>
+<img id="img5" src="https://agritech.tnau.ac.in/agriculture/agri_weemgt_weedcontrolmethods_clip_image003.jpg" width="300" height="220">
+</div>
+</div>
+
+<!-- 6 -->
+<div class="card">
+<h2>6) Harvesting</h2>
+<p class="info-text">
+Harvesting is cutting mature crops at the right time.
+Timely harvesting ensures better quality produce.
+</p>
+<button onclick="toggleImage('box6')">View Images</button>
+
+<div class="image-box" id="box6">
+<button onclick="changeImage('img6','before')">Before</button>
+<button onclick="changeImage('img6','after')">After</button><br>
+<img id="img6" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFHe25xqTiXWkk2V_4Z7j9Q6FPfQOQtT8jdA&s" width="300" height="220">
+</div>
+</div>
+
+<!-- 7 -->
+<div class="card">
+<h2>7) Threshing</h2>
+<p class="info-text">
+Threshing separates grains from harvested crops.
+This process prepares grains for storage and processing.
+</p>
+<button onclick="toggleImage('box7')">View Images</button>
+
+<div class="image-box" id="box7">
+<button onclick="changeImage('img7','before')">Before</button>
+<button onclick="changeImage('img7','after')">After</button><br>
+<img id="img7" src="https://media.gettyimages.com/id/1277562808/photo/rice-paddy-fields-farmers-harvest-and-thresh-by-hand-antananarivo-madagascar.jpg?s=612x612&w=gi&k=20&c=QXuikr6cB2cJECJOL5yF2VLHfM5b2XiqqS4f4zvWf9I=" width="300" height="220">
+</div>
+</div>
+
+<!-- 8 -->
+<div class="card">
+<h2>8) Storage</h2>
+<p class="info-text">
+Storage protects grains from moisture, pests, and spoilage.
+Proper storage maintains food quality for a long time.
+</p>
+<img src="https://d18x2uyjeekruj.cloudfront.net/wp-content/uploads/2023/06/godown.jpg" width="300" height="220" style="border-radius:10px;">
+</div>
+
+<script>
+function toggleImage(id){
+  document.getElementById(id).classList.toggle("show");
+}
+
+function changeImage(id, state){
+  const images = {
+    img1:{
+      before:"https://t3.ftcdn.net/jpg/05/56/88/18/360_F_556881864_T6KNWit9nKkRcgo7543KQQDJfIDvtocG.jpg",
+      after:"https://www.shutterstock.com/image-photo/agriculture-soil-preparation-before-plantation-260nw-789851941.jpg"
+    },
+    img2:{
+      before:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGNXFRpLc1dihfVyaI24bZ1zER6dSr7VDesQ&s",
+      after:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJVXMKbWqg2fI-0Spl8sDuq2CzXsT0glY8YQ&s"
+    },
+    img3:{
+      before:"https://static.vecteezy.com/system/resources/previews/069/593/401/non_2x/hand-adding-fertilizer-to-tomato-plants-in-a-garden-bed-photo.jpg",
+      after:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHnUzdV-BLuKGHUNWLPkkZuxmyI-uRg6A7nw&s"
+    },
+    img4:{
+      before:"https://media.gettyimages.com/id/1982228150/photo/watering-a-lettuce-field-in-the-traditional-way.jpg",
+      after:"https://www.shutterstock.com/image-photo/water-flows-through-irrigation-canal-260nw-2020157678.jpg"
+    },
+    img5:{
+      before:"https://agritech.tnau.ac.in/agriculture/agri_weemgt_weedcontrolmethods_clip_image003.jpg",
+      after:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGdQwWoNKaTebLtjn6dwUOootKewN6SSBYvA&s"
+    },
+    img6:{
+      before:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFHe25xqTiXWkk2V_4Z7j9Q6FPfQOQtT8jdA&s",
+      after:"https://www.shutterstock.com/image-photo/rice-fields-after-harvest-there-260nw-2415944757.jpg"
+    },
+    img7:{
+      before:"https://media.gettyimages.com/id/1277562808/photo/rice-paddy-fields-farmers-harvest-and-thresh-by-hand-antananarivo-madagascar.jpg",
+      after:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFKNvgE29Ft_qpPpV2aJNkQcYJFCACq-pa8g&s"
+    }
+  };
+  document.getElementById(id).src = images[id][state];
+}
+</script>
+
+</body>
+</html>

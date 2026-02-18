@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3 Crops Farming</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #a8ff78, #78ffd6);
+      text-align: center;
+      padding: 25px;
+    }
+
+    h1{
+      font-size: 40px;
+      color: darkgreen;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      margin-bottom: 10px;
+      animation: pop 1s ease;
+    }
+
+    @keyframes pop{
+      from{ transform: scale(0.7); opacity:0; }
+      to{ transform: scale(1); opacity:1; }
+    }
+
+    .container{
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card{
+      background: white;
+      width: 300px;
+      padding: 20px;
+      border-radius: 18px;
+      box-shadow: 0px 10px 20px rgba(0,0,0,0.25);
+      transition: 0.3s;
+      animation: slideUp 0.9s ease;
+    }
+
+    @keyframes slideUp{
+      from{ transform: translateY(50px); opacity:0; }
+      to{ transform: translateY(0); opacity:1; }
+    }
+
+    .card:hover{
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0px 12px 25px rgba(0,0,0,0.35);
+    }
+
+    img{
+      border-radius: 12px;
+      margin-top: 10px;
+    }
+
+    button{
+      padding: 10px 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      background: darkgreen;
+      color: white;
+      transition: 0.3s;
+      margin-top: 12px;
+    }
+
+    button:hover{
+      background: orange;
+      color: black;
+      transform: scale(1.08);
+    }
+
+    .info{
+      margin-top: 12px;
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+    }
+    /* Hidden by default */
+.info {
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+/* When active */
+.info.show {
+  max-height: 200px;
+  opacity: 1;
+  animation: scrollReveal 0.6s ease;
+}
+
+/* Scroll animation */
+@keyframes scrollReveal {
+  from {
+    transform: translateY(-20px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <h1>🌾 Farming of 6 Crops 🌾</h1>
+  <p style="font-weight:bold; color:#004d1a;">Click button to know about crop farming ✅</p>
+
+  <div class="container">
+
+    <!-- Paddy -->
+    <div class="card">
+      <h2>🌾 Paddy Farming</h2>
+      <img src="https://media.istockphoto.com/id/187251869/photo/rice-crop.jpg?s=612x612&w=0&k=20&c=ATxHepv7IZ99NcNKkA7WyPsrsjorIubeV1uZbXboGag="
+           height="200" width="260">
+      <div class="info" id="paddyText">Click below 👇</div>
+      <button onclick="showPaddy()">Show Details</button>
+    </div>
+
+    <!-- Banana -->
+    <div class="card">
+      <h2>🍌 Banana Farming</h2>
+      <img src="https://www.shutterstock.com/image-photo/banana-farms-plantations-inside-greenhouses-600nw-2215138431.jpg"
+           height="200" width="260">
+      <div class="info" id="bananaText">Click below 👇</div>
+      <button onclick="showBanana()">Show Details</button>
+    </div>
+
+    <!-- Tomato -->
+    <div class="card">
+      <h2>🍅 Tomato Farming</h2>
+      <img src="https://media.istockphoto.com/id/1308407651/photo/fresh-ripe-tomatoes-on-the-vine-growing-on-tomato-plants-in-a-greenhouse.jpg?s=612x612&w=0&k=20&c=cKCn_ejiCyEUbEK9FD6yxQep3Na1yEn-CtQHx0vxdm0="
+           height="200" width="260">
+      <div class="info" id="tomatoText">Click below 👇</div>
+      <button onclick="showTomato()">Show Details</button>
+    </div>
+
+    <!-- Flowers -->>
+     <div class="card">
+        <h2>💐Flowers Farming</h2>
+        <img src="https://hips.hearstapps.com/hmg-prod/images/close-up-of-red-tulips-blooming-in-garden-royalty-free-image-659090029-1546372637.jpg?crop=0.532xw:1.00xh;0.109xw,0"
+          height="200" width="260">
+        <div class="info" id="flowersText">Click below 👇</div>
+        <button onclick="showFlowers()">Show Details</button>
+     </div>
+
+     <!-- Strawberry -->
+       <div class="card">
+        <h2>🍓Strawberry Farming</h2>
+        <img src="https://images.immediate.co.uk/production/volatile/sites/10/2018/03/2048x1365-Best-strawberries-to-grow-LI1834878-9b05a14.jpg"
+          height="200" width="260">
+        <div class="info" id="strawberry">Click below 👇</div>
+        <button onclick="showstrawberry()">Show Details</button>
+     </div>
+
+    <!--cabbage-->
+        <div class="card">
+          <h2>🥦Cabbage Farming</h2>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr15akp33Xm-z8OQ9_Fhu7hkrfz5VAKniFiw&s"
+            height="200" width="260">
+            <div class="info" id="cabbage">Click below 👇</div>
+            <button onclick="showcabbage()">Show Details</button>
+        </div>
+
+  </div>
+
+  <script>
+    function showPaddy(){
+      const el=document.getElementById("paddyText");
+      el.innerHTML =
+        "✅ Season: Kharif / Rabi / Summer <br>✅ Needs more water <br>✅ Grows well in clay soil";
+        el.classList.add("show");
+    }
+
+    function showBanana(){
+      const el=document.getElementById("bananaText");
+      el.innerHTML =
+        "✅ Needs warm climate <br>✅ Requires regular irrigation <br>✅ Best soil: loamy soil";
+        el.classList.add("show")
+    }
+
+    function showTomato(){
+      const el=document.getElementById("tomatoText");
+      el.innerHTML =
+        "✅ Needs moderate climate <br>✅ Fertilizer: NPK + Potash <br>✅ Harvest in 60–90 days";
+        el.classList.add("show")
+      }
+
+
+    function showFlowers(){
+      const el=document.getElementById("flowersText");
+      el.innerHTML =
+      "✅ Needs Cool Climate <br>✅ Requires Regular irrigration <br>✅ Harvest in 60-70 days";
+      el.classList.add("show")
+    }
+
+    function showstrawberry(){
+      const el=document.getElementById("strawberry");
+      el.innerHTML =
+      "✅ cool, dry autumn months of September to November <br>✅ need consistently moist <br>✅ Harvest three to five weeks after they blossom";
+      el.classList.add("show")
+    }
+
+    function showcabbage(){
+      const el=document.getElementById("cabbage");
+      el.innerHTML =
+      "✅ Cabbage farming thrives in cool, moist climates <br>✅providing consistent irrigation every 5–12 days <br>✅  Harvest occurs in 60–120 days depending on variety. ";
+      el.classList.add("show")
+    }
+
+  </script>
+
+</body>
+</html>

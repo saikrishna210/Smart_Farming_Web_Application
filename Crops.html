@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Types of Rice</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(to bottom, #f8e3cb, #fff6ee);
+  color:#333;
+}
+
+/* Heading */
+.page-title{
+  text-align:center;
+  padding:40px 20px;
+}
+
+.page-title h2{
+  font-size:42px;
+  color:rebeccapurple;
+}
+
+.page-title p{
+  max-width:750px;
+  margin:15px auto 0;
+  font-size:17px;
+  line-height:1.7;
+  color:#555;
+}
+
+/* Section */
+.rice-section{
+  padding:60px 0;
+}
+
+.rice-container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  gap:50px;
+  background:white;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.12);
+  opacity:0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.rice-container.show{
+  opacity:1;
+  transform: translateY(0);
+}
+
+/* Alternate layout */
+.rice-section:nth-child(even) .rice-container{
+  flex-direction: row-reverse;
+}
+
+/* Image */
+.rice-image{
+  flex:1;
+}
+
+.rice-image img{
+  width:100%;
+  height:330px;
+  object-fit:cover;
+  border-radius:16px;
+  transition: transform 0.4s ease;
+}
+
+.rice-image img:hover{
+  transform: scale(1.06);
+}
+
+/* Content */
+.rice-content{
+  flex:1;
+}
+
+.rice-content span{
+  display:inline-block;
+  background:#f3e5ff;
+  color:rebeccapurple;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:bold;
+  margin-bottom:12px;
+}
+
+.rice-content h1{
+  font-size:38px;
+  margin-bottom:15px;
+  color:#222;
+}
+
+.rice-content p{
+  font-size:17px;
+  line-height:1.8;
+  color:#444;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .rice-container{
+    flex-direction:column !important;
+    text-align:center;
+  }
+
+  .rice-content h1{
+    font-size:30px;
+  }
+
+  .rice-image img{
+    height:250px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TITLE -->
+<div class="page-title">
+  <h2>🍚 Types of Rice</h2>
+  <p>
+    Rice is a staple food for millions of people around the world.
+    Different varieties of rice offer unique nutritional benefits,
+    taste, and health advantages.
+  </p>
+</div>
+
+<!-- WHITE RICE -->
+<section class="rice-section">
+  <div class="rice-container">
+    <div class="rice-image">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpbG9TsjhsnAOSzGGJuL3yhQCUPcD33bnxCQ&s">
+    </div>
+    <div class="rice-content">
+      <span>Most Common</span>
+      <h1>White Rice</h1>
+      <p>
+        White rice is a staple food that provides quick energy and is easy to digest.
+        Although it contains less fiber than brown rice, it is gluten-free,
+        affordable, and widely consumed across the world.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- BROWN RICE -->
+<section class="rice-section">
+  <div class="rice-container">
+    <div class="rice-image">
+      <img src="https://glendaembree.com/wp-content/uploads/2022/09/Brown-Rice-FEATURE.jpg">
+    </div>
+    <div class="rice-content">
+      <span>Whole Grain</span>
+      <h1>Brown Rice</h1>
+      <p>
+        Brown rice is a nutritious whole-grain food rich in fiber, vitamins,
+        and minerals. It improves digestion, helps control blood sugar levels,
+        supports heart health, and provides long-lasting energy.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- BLACK RICE -->
+<section class="rice-section">
+  <div class="rice-container">
+    <div class="rice-image">
+      <img src="https://assets.epicurious.com/photos/57b208020e4be0011c1bf087/1:1/w_2560%2Cc_limit/chinese-black-rice.jpg">
+    </div>
+    <div class="rice-content">
+      <span>Antioxidant Rich</span>
+      <h1>Black Rice</h1>
+      <p>
+        Black rice, also known as forbidden rice, is packed with antioxidants,
+        fiber, iron, and protein. It supports heart health, improves digestion,
+        helps manage blood sugar, and promotes overall wellness.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- RED RICE -->
+<section class="rice-section">
+  <div class="rice-container">
+    <div class="rice-image">
+      <img src="https://spiceboat.in/wp-content/uploads/2023/05/red-rice.png">
+    </div>
+    <div class="rice-content">
+      <span>High Fiber</span>
+      <h1>Red Rice</h1>
+      <p>
+        Red rice is rich in fiber and antioxidants that improve digestion,
+        boost immunity, strengthen bones, and support heart health.
+        It is especially beneficial for weight management and blood sugar control.
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+/* Scroll animation */
+const sections = document.querySelectorAll(".rice-container");
+
+window.addEventListener("scroll", ()=>{
+  sections.forEach(sec=>{
+    const pos = sec.getBoundingClientRect().top;
+    if(pos < window.innerHeight - 100){
+      sec.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>

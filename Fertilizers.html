@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crop Disease - Fertilizer Suggestion</title>
+
+  <style>
+    body{
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #c2ffd8, #465efb);
+      padding: 30px;
+      text-align: center;
+      color: white;
+    }
+
+    h1{
+      font-size: 40px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+      animation: pop 1s ease;
+    }
+
+    @keyframes pop{
+      from{ transform: scale(0.7); opacity: 0; }
+      to{ transform: scale(1); opacity: 1; }
+    }
+
+    .container{
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.2);
+      width: 320px;
+      padding: 20px;
+      border-radius: 18px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+      backdrop-filter: blur(8px);
+      transition: 0.3s;
+      animation: slideUp 0.8s ease;
+    }
+
+    @keyframes slideUp{
+      from{ transform: translateY(50px); opacity: 0; }
+      to{ transform: translateY(0px); opacity: 1; }
+    }
+
+    .card:hover{
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0px 10px 25px rgba(0,0,0,0.4);
+    }
+
+    h2{
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    button{
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      background: #00ff99;
+      color: black;
+      transition: 0.3s;
+    }
+
+    button:hover{
+      background: yellow;
+      transform: scale(1.08);
+    }
+
+    .footer{
+      margin-top: 30px;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🌿 Crop Disease & Fertilizer Suggestion 🌿</h1>
+  <p>Click on "Fertilizer" button to get suggestion ✅</p>
+
+  <div class="container">
+
+    <div class="card">
+      <h2 id="text">Leaves Turning Yellow Before Harvesting</h2>
+      <button onclick="problem()">Fertilizer</button>
+    </div>
+
+    <div class="card">
+      <h2 id="text1">Plant Grow is Slow</h2>
+      <button onclick="problem1()">Fertilizer</button>
+    </div>
+
+    <div class="card">
+      <h2 id="text2">Leaves are Purple</h2>
+      <button onclick="problem2()">Fertilizer</button>
+    </div>
+
+    <div class="card">
+      <h2 id="text3">Flowering is less / fruits not forming</h2>
+      <button onclick="problem3()">Fertilizer</button>
+    </div>
+
+    <div class="card">
+      <h2 id="text4">Leaves are dry / edges burning</h2>
+      <button onclick="problem4()">Fertilizer</button>
+    </div>
+
+    <div class="card">
+      <h2 id="text5">Weak stem / plant falling down</h2>
+      <button onclick="problem5()">Fertilizer</button>
+    </div>
+
+  </div>
+
+
+  <script>
+    function problem(){
+      document.getElementById("text").innerHTML =`
+      <img src="https://image.made-in-china.com/202f0j00aJmbjCfIlGcy/Urea-Nitrogen-Fertilizer-25kg-Packing-Good-Water-Soluble-Agriculture-Urea-Time-Controlled-Fertilizer.webp" 
+                style="width:150px;margin-bottom:10px;">`
+      // ✅ Use Urea / Nitrogen Fertilizer`;
+    }
+
+    function problem1(){
+      document.getElementById("text1").innerHTML = `
+      <img src="https://gardengenie.in/wp-content/uploads/2023/11/NPK-19-19-19-900g-Front.webp"
+                style="width:150px;margin-bottom:10px;">`
+      // ✅ Use NPK 19:19:19`;
+    }
+
+    function problem2(){
+      document.getElementById("text2").innerHTML = `
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbVv-GFkNcZ-KeeTWRb1ksWLkKpJRisbczgg&s"
+                style="width:150px;margin-bottom:10px;">`
+      // ✅ Use DAP / Phosphorus (P)`;
+    }
+
+    function problem3(){
+      document.getElementById("text3").innerHTML = `
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1NFhcI1SRSDS1135ZINOLvPxPn0OEDCF60Q&s"
+                style="width:150px;margin-bottom:10px;">`
+      // ✅ Use Potash (K) / MOP`;
+    }
+
+    function problem4(){
+      document.getElementById("text4").innerHTML = `
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQj2g_O1HiRIPk_kHgD4WQiCwdU06M_rh1Dw&s"
+                style='width:150px;margin-bottom:10px;'>`
+      // ✅ Use Potash / Magnesium`;
+    }
+
+    function problem5(){
+      document.getElementById("text5").innerHTML = `
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuLbql56BOLSG_fgnaMluIo32nq3cH60azyQ&s"
+              style='width:150px;margin-bottom:10px;'>`
+      // ✅ Use Calcium / Boron`;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1d976c, #93f9b9);
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.contact-container{
+  width:90%;
+  max-width:1100px;
+  display:flex;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(12px);
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.3);
+  overflow:hidden;
+}
+
+
+.contact-form{
+  flex:1;
+  padding:40px;
+  background:white;
+}
+
+.contact-form h2{
+  color:#1d976c;
+  margin-bottom:25px;
+}
+
+.row{
+  display:flex;
+  gap:15px;
+}
+
+.input-box{
+  width:100%;
+  position:relative;
+  margin-bottom:18px;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+  width:100%;
+  padding:12px 40px 12px 12px;
+  border:1px solid #ccc;
+  border-radius:10px;
+  outline:none;
+  font-size:14px;
+}
+
+.input-box textarea{
+  resize:none;
+  height:100px;
+}
+
+.input-box i{
+  position:absolute;
+  right:12px;
+  top:50%;
+  transform:translateY(-50%);
+  color:#1d976c;
+}
+
+.send-btn{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:25px;
+  background:#1d976c;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.send-btn:hover{
+  background:#ff9800;
+  color:black;
+}
+
+#responseMsg{
+  margin:10px 0;
+  font-weight:bold;
+  text-align:center;
+  animation: fadeIn 0.5s ease;
+}
+
+.contact-info{
+  flex:1;
+  padding:40px;
+  color:white;
+  background: linear-gradient(135deg,#1d976c,#0c7b93);
+}
+
+.contact-info h2{
+  margin-bottom:20px;
+}
+
+.contact-info p{
+  line-height:1.6;
+}
+
+.info-box{
+  display:flex;
+  align-items:center;
+  margin-top:20px;
+}
+
+.icon{
+  width:45px;
+  height:45px;
+  background:white;
+  color:#1d976c;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  margin-right:15px;
+  font-size:18px;
+}
+
+
+@media(max-width:768px){
+  .contact-container{
+    flex-direction:column;
+  }
+}
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="contact-container">
+
+  
+  <div class="contact-form">
+    <h2>Get In Touch</h2>
+
+    <form id="contactForm">
+
+      <div class="row">
+        <div class="input-box">
+          <input type="text" id="firstName" placeholder="First Name">
+          <i class="fa fa-user"></i>
+        </div>
+        <div class="input-box">
+          <input type="text" placeholder="Last Name">
+          <i class="fa fa-user"></i>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="input-box">
+          <input type="email" id="email" placeholder="Email">
+          <i class="fa fa-envelope"></i>
+        </div>
+        <div class="input-box">
+          <select>
+            <option>-- Choose Subject --</option>
+            <option>Farming Guidance</option>
+            <option>Crop Information</option>
+            <option>General Query</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="input-box">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <i class="fa fa-pen"></i>
+      </div>
+
+      <p id="responseMsg"></p>
+
+      <button class="send-btn">Send Message</button>
+    </form>
+  </div>
+
+
+  <div class="contact-info">
+    <h2>Contact Us</h2>
+    <p>
+      Mandapaka Village, Tanuku Mandal<br>
+      West Godavari, Andhra Pradesh<br>
+      India – 534218
+    </p>
+
+    <div class="info-box">
+      <div class="icon"><i class="fa fa-phone"></i></div>
+      <div>
+        <h4>Call Us</h4>
+        <p>+91 9640546719</p>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <div class="icon"><i class="fa fa-envelope"></i></div>
+      <div>
+        <h4>Email</h4>
+        <p>chundrukrishna7@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let firstName = document.getElementById("firstName").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let message = document.getElementById("message").value.trim();
+  let response = document.getElementById("responseMsg");
+
+  if(firstName === "" || email === "" || message === ""){
+    response.style.color = "red";
+    response.innerText = "❌ Please fill all required fields";
+    return;
+  }
+
+  response.style.color = "green";
+  response.innerText = "✅ Message sent successfully!";
+  this.reset();
+});
+</script>
+
+</body>
+</html>
